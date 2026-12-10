@@ -1,0 +1,41 @@
+wheel-component .wheel {
+    position: relative;
+    --value: 75%;
+    background: conic-gradient(
+        var(--color-secondary) var(--value),
+        var(--color-inactive) 0
+    );
+
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+
+}
+
+wheel-component .wheel::before {
+    content: "";
+    background-color: var(--color-primary);
+    border-radius: 50%;
+
+    position: absolute;
+    inset: 10px;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+wheel-component .animated {
+    animation: spin 1s linear infinite;
+}
+
+wheel-component .hidden {
+    visibility: hidden;
+}

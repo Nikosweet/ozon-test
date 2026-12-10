@@ -1,0 +1,23 @@
+@import '../shared/ui/ui.css';
+@import '../widgets/loader/loader.css';
+
+:root {
+    --color-primary: #fff;
+    --color-secondary: #005bff;
+    --color-inactive: #E0E6EF;
+    --color-opposite: #000;
+
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    color: var(--color-opposite);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    min-width: 100vw;
+}

@@ -1,0 +1,12 @@
+list-container .list {
+    display: flex;
+    gap: 12px;
+}
+
+list-container .row {
+    flex-direction: row;
+}
+
+list-container .column {
+    flex-direction: column;
+}

@@ -1,0 +1,64 @@
+beautiful-switch {
+    display: inline-block;
+}
+
+beautiful-switch .switch {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+beautiful-switch .switch__input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    opacity: 0;
+}
+
+beautiful-switch .switch__background {
+    position: relative;
+    flex-shrink: 0; /* Не сжимаемся! */
+    
+    width: 44px;
+    height: 28px;
+    border-radius: 14px;
+
+    background-color: var(--color-inactive);
+    transition: background-color 0.2s;
+
+}
+
+beautiful-switch .switch__background::before {
+    content: "";
+
+    position: absolute;
+    top: 2px;
+    left: 2px;
+
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+
+    background-color: var(--color-primary);
+    transition: transform 0.2s; /* Хотелось бы поменять right, но из-за заданного left оно не сработает :( */
+}
+
+beautiful-switch .switch__input:checked + .switch__background {
+    background-color: var(--color-secondary);
+}
+
+beautiful-switch .switch__input:checked + .switch__background::before {
+    transform: translateX(16px); /* Не нравится мне этот способ, приходится считать пиксели самому */
+}
+
+.switch__input:focus-visible + .switch__background {
+    outline: 2px solid var(--color-secondary);
+    outline-offset: 3px; /*Прикольно, помню была проблема, что border увеличивал размеры элемента. Узнал, как решить. */
+}
+
+/* А еще сюда бы сторибук для тестов */
