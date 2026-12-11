@@ -91,3 +91,8 @@ input[type='file'] {
 	max-width: 100%;
 }
 
+label,
+input,
+button {
+    -webkit-tap-highlight-color: transparent;
+}
