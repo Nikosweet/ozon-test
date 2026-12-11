@@ -8,7 +8,7 @@ const animateClick = (event) => {
 
     wheel.classList.toggle('animated', isActive); // Прикольно, что даже такая штука есть, да?
 
-    logClick({isActive: !isActive})
+    logClick({isActive: isActive})
 }
 
 export default animateClick;

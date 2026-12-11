@@ -17,7 +17,7 @@ const logger = (nodeName) => {
     const logInput = debounce((data) => {
             log({'eventName': 'input', nodeName, data})
         }, 
-        5000
+        2000
     );
 
     return {

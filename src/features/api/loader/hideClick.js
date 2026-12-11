@@ -8,7 +8,7 @@ const hideClick = (event) => {
 
     wheel.classList.toggle('hidden', isActive);
 
-    logClick({isActive: !isActive})
+    logClick({isActive: isActive})
 }
 
 export default hideClick;
