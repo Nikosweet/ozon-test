@@ -11,15 +11,15 @@ class State extends HTMLElement {
     connectedCallback() {
         const list = document.createElement('list-container');
 
-        const media = window.matchMedia('(orientation: landscape)'); // learn javascript
+        // const media = window.matchMedia('(orientation: landscape)'); // learn.javascript.ru
 
-        const updateDirection = () => {
-            list.setAttribute('direction', media.matches ? 'column' : 'row');
-        }
+        // const updateDirection = () => {
+        //     list.setAttribute('direction', media.matches ? 'column' : 'row');
+        // }
 
-        updateDirection();
+        // updateDirection();
 
-        media.onchange = updateDirection;
+        // media.onchange = updateDirection;
 
         const value = document.createElement('beautiful-input');
         const animate = document.createElement('beautiful-switch');
