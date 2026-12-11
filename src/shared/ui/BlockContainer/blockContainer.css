@@ -9,6 +9,8 @@ block-container {
     height: 568px;
 
     box-sizing: border-box;
+    max-width: 100vw;
+    max-height: 100dvh;
 }
 
 @media (orientation: landscape) {
@@ -16,7 +18,5 @@ block-container {
         flex-direction: row;
         width: 568px;
         height: 320px;
-        max-width: 100vw;
-        max-height: 100dvh;
     }
 }

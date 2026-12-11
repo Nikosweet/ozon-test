@@ -3,10 +3,6 @@ class ListContainer extends HTMLElement {
         const list = document.createElement('ul');
         list.className = 'list';
         
-        const direction = this.getAttribute('direction') === 'column' ? 'column' : 'row';
-        if (direction === 'column') list.classList.add('column');
-        else list.classList.add('row');
-
         const children = [...this.children];
 
         for(let i = 0; i < children.length; i++) {

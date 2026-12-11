@@ -11,16 +11,6 @@ class State extends HTMLElement {
     connectedCallback() {
         const list = document.createElement('list-container');
 
-        // const media = window.matchMedia('(orientation: landscape)'); // learn.javascript.ru
-
-        // const updateDirection = () => {
-        //     list.setAttribute('direction', media.matches ? 'column' : 'row');
-        // }
-
-        // updateDirection();
-
-        // media.onchange = updateDirection;
-
         const value = document.createElement('beautiful-input');
         const animate = document.createElement('beautiful-switch');
         const hide = document.createElement('beautiful-switch');
