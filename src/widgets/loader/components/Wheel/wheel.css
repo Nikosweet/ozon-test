@@ -11,6 +11,9 @@ wheel-component .wheel {
 
     border-radius: 50%;
 
+    animation: spin 1s linear infinite;
+    animation-play-state: paused;
+
 }
 
 wheel-component .wheel::before {
@@ -20,6 +23,7 @@ wheel-component .wheel::before {
 
     position: absolute;
     inset: 10px;
+
 }
 
 @keyframes spin {
@@ -33,7 +37,7 @@ wheel-component .wheel::before {
 }
 
 wheel-component .animated {
-    animation: spin 1s linear infinite;
+    animation-play-state: running;
 }
 
 wheel-component .hidden {
